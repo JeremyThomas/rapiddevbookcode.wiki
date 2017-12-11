@@ -2,7 +2,7 @@
 # LLBLGen Pro Typed Data Context Driver for LINQPad
 
 
-[A LLBLGen Pro](http://www.llblgen.com) Typed Data Context Driver for[LINQPad](http://www.linqpad.net/) which provides first-class support for[LLBLGen Pro](http://www.llblgen.com) ILinqMetaData to enable, among other things, the generated entities to be shown in the Schema Explorer. Notable features include: schema explorer tool-tips, displaying SQL column information, grouping entities by schema and/or table prefix, ability to select additional assemblies and namespaces, ability to import connections from those of earlier LLBL versions, includes [Four Custom Visualizers](LINQPadCustomVisualizer&referringTitle=LINQPad).
+[A LLBLGen Pro](http://www.llblgen.com) Typed Data Context Driver for [LINQPad](http://www.linqpad.net/) which provides first-class support for[LLBLGen Pro](http://www.llblgen.com) ILinqMetaData to enable, among other things, the generated entities to be shown in the Schema Explorer. Notable features include: schema explorer tool-tips, displaying SQL column information, grouping entities by schema and/or table prefix, ability to select additional assemblies and namespaces, ability to import connections from those of earlier LLBL versions, includes [Four Custom Visualizers](LINQPadCustomVisualizer&referringTitle=LINQPad).
 
 
 
@@ -63,7 +63,7 @@ In the connection dialog put in:
 [![image](http://download-codeplex.sec.s-msft.com/Download?ProjectName=RapidDevBookCode&DownloadId=842862 "image")](http://download-codeplex.sec.s-msft.com/Download?ProjectName=RapidDevBookCode&DownloadId=842861)
 
 
-### And for Northwind with Adapter, with the adapter there is an option to specify a method to use to register[Custom Function Mapping](http://www.llblgen.com/documentation/4.1/LLBLGen%20Pro%20RTF/Using%20the%20generated%20code/Linq/gencode_linq_functionmappings.htm#FunctionMappingStore) so they are available to LINQPad
+### And for Northwind with Adapter, with the adapter there is an option to specify a method to use to register [Custom Function Mapping](http://www.llblgen.com/documentation/4.1/LLBLGen%20Pro%20RTF/Using%20the%20generated%20code/Linq/gencode_linq_functionmappings.htm#FunctionMappingStore) so they are available to LINQPad
 
 
 [![image](http://download-codeplex.sec.s-msft.com/Download?ProjectName=RapidDevBookCode&DownloadId=842864 "image")](http://download-codeplex.sec.s-msft.com/Download?ProjectName=RapidDevBookCode&DownloadId=842863)
@@ -164,7 +164,7 @@ publicclass SQLTraceEventArgs : EventArgs
 
 
 
-See [SQLTraceEventArgs.cs](https://rapiddevbookcode.codeplex.com/SourceControl/latest#LLBL Pro v4.1/AW.Helper.LLBL/SQLTraceEventArgs.cs) and [CommonDaoBase.Extended.cs](https://rapiddevbookcode.codeplex.com/SourceControl/latest#LLBL Pro v4.1/AW.Data/DaoClasses/CommonDaoBase.Extended.cs) for an example of how to do this. 
+See [SQLTraceEventArgs.cs](https://github.com/JeremyThomas/rapiddevbookcode/blob/LLBL_Pro_v4.2/AW.Data/DaoClasses/CommonDaoBase.Extended.cs) and [CommonDaoBase.Extended.cs](https://github.com/JeremyThomas/rapiddevbookcode/blob/LLBL_Pro_v4.2/AW.Data/DaoClasses/CommonDaoBase.Extended.cs) for an example of how to do this. 
 For selfservicing the SQL trace only works for entity queries but not projections.
 
 For Adapter you could add references to AW.Helper.dll and AW.Helper.LLBL.dll and then put this in your DataAccessAdapter:
@@ -213,7 +213,9 @@ public override int ExecuteActionQuery(IActionQuery queryToExecute)
 /// <param name = "pageNumber">The page number to retrieve</param>
 /// <param name = "pageSize">the page size to retrieve</param>
 /// <returns>ready to use query to use.</returns>
-protected override IRetrievalQuery CreateSelectDQ(IEntityFields2 fieldsToFetch, IFieldPersistenceInfo[] persistenceInfoObjects,IPredicateExpression filter, long maxNumberOfItemsToReturn, ISortExpression sortClauses, IRelationCollection relationsToWalk,bool allowDuplicates, IGroupByCollection groupByClause, int pageNumber, int pageSize)
+protected override IRetrievalQuery CreateSelectDQ(IEntityFields2 fieldsToFetch, IFieldPersistenceInfo[] persistenceInfoObjects,
+IPredicateExpression filter, long maxNumberOfItemsToReturn, ISortExpression sortClauses, IRelationCollection relationsToWalk,
+bool allowDuplicates, IGroupByCollection groupByClause, int pageNumber, int pageSize)
 {
   var query = base.CreateSelectDQ(fieldsToFetch, persistenceInfoObjects, filter, maxNumberOfItemsToReturn, sortClauses, relationsToWalk,
   allowDuplicates, groupByClause, pageNumber, pageSize);
