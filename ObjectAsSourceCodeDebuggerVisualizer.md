@@ -33,7 +33,7 @@ At the time I wrote this tool, late 2014, none of these other tools did quite wh
 ## Using the Source Code Generation API
 
 
-The class is here [CSharpSerializer.cs](https://rapiddevbookcode.codeplex.com/SourceControl/latest#LLBL), the method to call is CSharpSerializer.SerializeToCSharp, unit tests are here[CSharpSerializerTests.cs](https://rapiddevbookcode.codeplex.com/SourceControl/latest#LLBL Pro v4.2/AW.Test/CSharpSerializerTests.cs)
+The class is here [CSharpSerializer.cs](https://rapiddevbookcode.codeplex.com/SourceControl/latest#LLBL), the method to call is CSharpSerializer.SerializeToCSharp, unit tests are here[CSharpSerializerTests.cs](https://github.com/JeremyThomas/rapiddevbookcode/blob/LLBL_Pro_v4.2/AW.Test/CSharpSerializerTests.cs)
 
 
 

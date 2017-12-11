@@ -7,7 +7,7 @@ GridDataEditor is a essentially a paged [DataGridView](http://msdn.microsoft.com
 - Paging, which can be set to any size but defaults to 30 rows
 - Filterable and searchable, thanks to be based upon [ADGV.AdvancedDataGridView](https://adgv.codeplex.com) and the [Objectlistview](http://teamjohnston.net/blog/category/objectlistview/ "http://teamjohnston.net/blog/category/objectlistview/") implementation of IBindingListView applied to the bound data
 - If the data is editable then any enums columns will be combo boxes with the enum as a lookup datasource
-- DateTime cells are edited with a [DateTimeEditingControl](https://rapiddevbookcode.codeplex.com/SourceControl/latest#LLBL Pro v4.1/AW.Winforms.Helpers/Controls/DataGridViewDateTimeColumn.cs)
+- DateTime cells are edited with a [DateTimeEditingControl](https://github.com/JeremyThomas/rapiddevbookcode/blob/LLBL_Pro_v4.2/AW.Winforms.Helpers/Controls/DataGridViewDateTimeColumn.cs)
 - The contents can exported to Excel or PDF via a [Microsoft.Reporting.WinForms.ReportViewer](http://msdn.microsoft.com/en-us/library/microsoft.reporting.winforms.reportviewer(v=vs.100).aspx) control.
 - Option to switch to a [DataGrid](http://msdn.microsoft.com/en-us/library/system.windows.forms.datagrid(v=vs.110).aspx) to navigate to related objects.
 
@@ -31,7 +31,7 @@ GridDataEditor is a essentially a paged [DataGridView](http://msdn.microsoft.com
 - [HierarchyEditor](LINQPadHierarchyEditor), based on the DataTreeView, for displaying and editing[Adjacency List](http://articles.sitepoint.com/article/hierarchical-data-database) (self referencing) data. ([Available in LINQPad](LINQPadCustomVisualizer) )
 - [Entity Browser](EntityDataBrowser) to browse and edit[LLBLGen Pro](http://www.llblgen.com/) entities from a database. ([Available in LINQPad](LINQPadCustomVisualizer) )
 - [Object Inspector](ObjectInspector) for browsing the properties of an object and any objects it references. ([Available in LINQPad](LINQPadCustomVisualizer) )
-- [QueryRunner](https://rapiddevbookcode.codeplex.com/SourceControl/latest#LLBL Pro v4.1/AW.Winforms.Helpers/QueryRunner/QueryRunner.cs). A query runner user control (poor man's version of[LINQPad](http://www.linqpad.net/)).
+- [QueryRunner](https://github.com/JeremyThomas/rapiddevbookcode/blob/LLBL_Pro_v4.2/AW.Winforms.Helpers/QueryRunner/QueryRunner.cs). A query runner user control (poor man's version of[LINQPad](http://www.linqpad.net/)).
 
 
 ### To do

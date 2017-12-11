@@ -23,11 +23,11 @@ this.Explore()
 ```
 
 
-Examples of other uses are in the [Northwind.Win Exe](https://rapiddevbookcode.codeplex.com/SourceControl/latest#LLBL Pro v4.1/Northwind/Northwind.Win/FrmEntityBrowser.cs) and in the [AW.Win Exe](https://rapiddevbookcode.codeplex.com/SourceControl/latest#LLBL Pro v4.1/AW.Win/frmMain.cs)
+Examples of other uses are in the [Northwind.Win Exe](https://github.com/JeremyThomas/rapiddevbookcode/blob/LLBL_Pro_v4.2/Northwind/Northwind.Win/FrmEntityBrowser.cs) and in the [AW.Win Exe](https://github.com/JeremyThomas/rapiddevbookcode/blob/LLBL_Pro_v4.2/AW.Win/frmMain.cs)
 
 
 
-The full class name for the the [User Control](https://msdn.microsoft.com/en-us/library/system.windows.forms.usercontrol(v=vs.110).aspx) is: [AW.Winforms.Helpers.LLBL.UsrCntrlEntityExplorer](https://rapiddevbookcode.codeplex.com/SourceControl/latest#LLBL Pro v4.2/AW.Winforms.Helpers.LLBL/UsrCntrlEntityExplorer.cs).
+The full class name for the the [User Control](https://msdn.microsoft.com/en-us/library/system.windows.forms.usercontrol(v=vs.110).aspx) is: [AW.Winforms.Helpers.LLBL.UsrCntrlEntityExplorer](https://github.com/JeremyThomas/rapiddevbookcode/blob/LLBL_Pro_v4.2/AW.Winforms.Helpers.LLBL/UsrCntrlEntityExplorer.cs).
 
 
 ## Options

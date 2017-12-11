@@ -48,7 +48,7 @@ or use [ILMerge-GUI](https://ilmergegui.codeplex.com/ "Graphical interface to th
 ### Note
 
 
-Unfortunately you can't register a debugger visualizer for interfaces so every IEnumerable class must registered individually. The, over 500, mainly BCL, classes that are registered can be seen in the file[VisualizerRegistrations.cs](https://rapiddevbookcode.codeplex.com/SourceControl/latest#LLBL Pro v4.2/AW.DebugVisualizers/VisualizerRegistrations.cs), you can easily add more to the source code.
+Unfortunately you can't register a debugger visualizer for interfaces so every IEnumerable class must registered individually. The, over 500, mainly BCL, classes that are registered can be seen in the file[VisualizerRegistrations.cs](https://github.com/JeremyThomas/rapiddevbookcode/blob/LLBL_Pro_v4.2/AW.DebugVisualizers/VisualizerRegistrations.cs), you can easily add more to the source code.
 
 
 

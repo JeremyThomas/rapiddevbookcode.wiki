@@ -17,7 +17,7 @@ An object viewer/inspector/browser for browsing the properties of an object and 
 
 
 
-(See [AW.Winforms.Helpers.FrmEntityViewer](https://rapiddevbookcode.codeplex.com/SourceControl/latest#LLBL Pro v4.1/AW.Winforms.Helpers/EntityViewer/FrmEntityViewer.cs))
+(See [AW.Winforms.Helpers.FrmEntityViewer](https://github.com/JeremyThomas/rapiddevbookcode/blob/LLBL_Pro_v4.2/AW.Winforms.Helpers/EntityViewer/FrmEntityViewer.cs))
 
 
 

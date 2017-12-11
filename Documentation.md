@@ -19,12 +19,12 @@ The [book](http://www.lulu.com/product/paperback/rapid-c%23-windows-development-
   - **[LLBLGen Pro Driver](LLBL4linqpad)** to show[LLBLGen Pro](http://www.llblgen.com) generated entities in the Schema Explorer.
   - [Custom Visualizers](LINQPadCustomVisualizer) that expose some of the[Winform Controls](Controls) below to be displayed in the[LINQPad](http://www.linqpad.net) output panel.
 - [Winform Controls](Controls)
-  - **[DataTreeView](https://rapiddevbookcode.codeplex.com/SourceControl/latest#LLBL Pro v4.1/AW.Winforms.Helpers/Controls/DataTreeView.cs)**. An enhanced version of this[Databound TreeView control](http://www.codeproject.com/KB/tree/bindablehierarchicaltree.aspx) for displaying[Adjacency List](http://articles.sitepoint.com/article/hierarchical-data-database) (self referencing) data.
+  - **[DataTreeView](https://github.com/JeremyThomas/rapiddevbookcode/blob/LLBL_Pro_v4.2/AW.Winforms.Helpers/Controls/DataTreeView.cs)**. An enhanced version of this[Databound TreeView control](http://www.codeproject.com/KB/tree/bindablehierarchicaltree.aspx) for displaying[Adjacency List](http://articles.sitepoint.com/article/hierarchical-data-database) (self referencing) data.
   - [HierarchyEditor](LINQPadHierarchyEditor), based on the DataTreeView, for displaying and editing[Adjacency List](http://articles.sitepoint.com/article/hierarchical-data-database) (self referencing) data. ([Available in LINQPad](LINQPadCustomVisualizer) )
   - [GridDataEditor](GridDataEditor). Essentially a paged[DataGridView](http://msdn.microsoft.com/en-us/library/system.windows.forms.datagridview.aspx), implemented as a [UserControl](http://msdn.microsoft.com/en-us/library/system.windows.forms.usercontrol.aspx) containing an [ADGV.AdvancedDataGridView](https://adgv.codeplex.com/) and two[BindingNavigator](http://msdn.microsoft.com/en-us/library/b9y7cz6d.aspx)’s, one for the data and one for the pages. ([Available in LINQPad](LINQPadCustomVisualizer) )
   - [Entity Browser](EntityDataBrowser) to browse and edit[LLBLGen Pro](http://www.llblgen.com) entities from a database. ([Available in LINQPad](LINQPadCustomVisualizer) )
   - [Object Inspector](ObjectInspector) for browsing the properties of an object and any objects it references. ([Available in LINQPad](LINQPadCustomVisualizer) )
-  - **[QueryRunner](https://rapiddevbookcode.codeplex.com/SourceControl/latest#LLBL Pro v4.1/AW.Winforms.Helpers/QueryRunner/QueryRunner.cs)**. A query runner user control (poor man's version of[LINQPad](http://www.linqpad.net)).
+  - **[QueryRunner](https://github.com/JeremyThomas/rapiddevbookcode/blob/LLBL_Pro_v4.2/AW.Winforms.Helpers/QueryRunner/QueryRunner.cs)**. A query runner user control (poor man's version of[LINQPad](http://www.linqpad.net)).
 
 
 

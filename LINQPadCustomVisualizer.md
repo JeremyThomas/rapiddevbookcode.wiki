@@ -17,7 +17,7 @@ DisplayInGrid returns an empty enumeration rather than void simply so it can be 
 #### Saving changes
 
 
-To save the changes to the DB a DataEditorPersister must be supplied, except for LINQToSQL and LLBL queries, where there are extension methods which use built-in LINQToSQL and LLBL DataEditorPersisters. If no[DataEditorPersister](https://rapiddevbookcode.codeplex.com/SourceControl/latest#LLBL%20Pro v4.1/AW.Winforms.Helpers/Controls/DataEditorPersister.cs) is provided then the [GridDataEditor](GridDataEditor "http://msdn.microsoft.com/en-us/library/system.windows.forms.datagridview.aspx") will be in a readonly mode.
+To save the changes to the DB a DataEditorPersister must be supplied, except for LINQToSQL and LLBL queries, where there are extension methods which use built-in LINQToSQL and LLBL DataEditorPersisters. If no [DataEditorPersister](https://github.com/JeremyThomas/rapiddevbookcode/blob/LLBL_Pro_v4.2/AW.Winforms.Helpers/Controls/DataEditorPersister.cs) is provided then the [GridDataEditor](GridDataEditor "http://msdn.microsoft.com/en-us/library/system.windows.forms.datagridview.aspx") will be in a readonly mode.
 
 
 #### Example
@@ -32,7 +32,7 @@ Customers.DisplayInGrid()
 
 #### Usage
 
-Call one of the overloads and variations of the DisplayInGrid extension method listed here:[LLBL](https://rapiddevbookcode.codeplex.com/SourceControl/latest#LLBL Pro v4.1/AW.LLBLGen.DataContextDriver/CustomVisualizers.cs), [Other](https://rapiddevbookcode.codeplex.com/SourceControl/latest#LLBL Pro v4.1/AW.LinqPadExtensions/CustomVisualizers.cs)
+Call one of the overloads and variations of the DisplayInGrid extension method listed here:[LLBL](https://github.com/JeremyThomas/rapiddevbookcode/blob/LLBL_Pro_v4.2/AW.LLBLGen.DataContextDriver/CustomVisualizers.cs), [Other](https://github.com/JeremyThomas/rapiddevbookcode/blob/LLBL_Pro_v4.2/AW.LinqPadExtensions/CustomVisualizers.cs)
 
 
 
@@ -61,8 +61,8 @@ As well as the treeview there is a propertygrid showing the currently selected n
 
 #### Usage
 
-Call one of the overloads and variations of the DisplayHierarchyInTree extension method listed here:[LLBL](https://rapiddevbookcode.codeplex.com/SourceControl/latest#LLBL Pro v4.1/AW.LLBLGen.DataContextDriver/CustomVisualizers.cs), [Other](https://rapiddevbookcode.codeplex.com/SourceControl/latest#LLBL Pro v4.1/AW.LinqPadExtensions/CustomVisualizers.cs)
-You need to supply the name of the identity property, the parent property name and the name of the property to be displayed in the tree. You can optionally supply an[DataEditorPersister](https://rapiddevbookcode.codeplex.com/SourceControl/latest#LLBL Pro v4.1/AW.Winforms.Helpers/Controls/DataEditorPersister.cs) to persist any changes you make.
+Call one of the overloads and variations of the DisplayHierarchyInTree extension method listed here:[LLBL](https://github.com/JeremyThomas/rapiddevbookcode/blob/LLBL_Pro_v4.2/AW.LLBLGen.DataContextDriver/CustomVisualizers.cs), [Other](https://github.com/JeremyThomas/rapiddevbookcode/blob/LLBL_Pro_v4.2/AW.LinqPadExtensions/CustomVisualizers.cs)
+You need to supply the name of the identity property, the parent property name and the name of the property to be displayed in the tree. You can optionally supply an[DataEditorPersister](https://github.com/JeremyThomas/rapiddevbookcode/blob/LLBL_Pro_v4.2/AW.Winforms.Helpers/Controls/DataEditorPersister.cs) to persist any changes you make.
 
 
 
@@ -100,7 +100,7 @@ this.Explore()
 
 #### Usage
 
-Call the Explore extension method listed here: [LLBL](https://rapiddevbookcode.codeplex.com/SourceControl/latest#LLBL Pro v4.1/AW.LLBLGen.DataContextDriver/CustomVisualizers.cs)
+Call the Explore extension method listed here: [LLBL](https://github.com/JeremyThomas/rapiddevbookcode/blob/LLBL_Pro_v4.2/AW.LLBLGen.DataContextDriver/CustomVisualizers.cs)
 
 
 
