@@ -4,8 +4,12 @@ I was wanting to evaluate Linq to LLBLGen but there was no working example code 
 ## AdventureWorks links:
 * [Adventure Works Cycles Business Scenarios](http://msdn.microsoft.com/en-us/library/ms124825(v=sql.100).aspx)
 * [Analysis of the AdventureWorks sample database by Wilson Mar](http://www.wilsonmar.com/sql_adventureworks.htm)
-* [Microsoft SQL Server Community Projects & Samples](http://sqlserversamples.codeplex.com)
-* [AdventureWorks Data Dictionary](http://msdn.microsoft.com/en-us/library/ms124438(v=sql.100).aspx)
+* [Microsoft SQL Server Community Projects & Samples](https://github.com/Microsoft/sql-server-samples/releases/tag/adventureworks)
+* [adventureworks2008r2](https://github.com/Microsoft/sql-server-samples/releases/tag/adventureworks2008r2)
+* [adventureworks2008r2](https://github.com/Microsoft/sql-server-samples/releases/tag/adventureworks2008r2)
+* [adventureworks 2005 Orig](https://github.com/myblogginglife/AdventureworksDB2005)
+* [AdventureWorks Data Dictionary 2008](http://msdn.microsoft.com/en-us/library/ms124438(v=sql.100).aspx)
+* [AdventureWorks Data Dictionary 2005 Orig](https://docs.microsoft.com/en-us/previous-versions/sql/sql-server-2005/ms124438(v=sql.90))
 ### Other AdventureWorks samples:
 * [AdventureWorks Data Binding sample demonstrates data binding that uses the Entity Framework](http://code.msdn.microsoft.com/AdventureWorks-Data-702f3dea)
 * Linq to SQL, WPF and AdventureWorksLT:[AdventureWorks.WPF (Part 1)](http://www.codeproject.com/KB/WPF/AdventureWorks_Part1.aspx)
